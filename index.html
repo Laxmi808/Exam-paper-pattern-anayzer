@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Exam  Paper Pattern Analyzer</title>
+<head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1> Exam Paper Pattern Analyzer</h1>
+<textarea id="inputText" placeholder="Paste your question paper here..."></textarea>
+<input type="file" id="fileInput">
+<button onclick="analyzePaper()">Analyze</button>
+<div class="dashboard" id="dashboard"></div>
+<canvas id="chart"></canvas>
+<canvas id="pieChart"></canvas>
+<div class="footer">Developed by Laxmi Kumari, Renu, Kshama Sharma</div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>
